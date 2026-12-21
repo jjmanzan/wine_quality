@@ -3,9 +3,6 @@ import numpy as np
 import matplotlib.pyplot as plt
 import seaborn as sns
 
-# Variables
-# 
-
 # Read csv and put in data frame
 wine_quality = pd.read_csv('winequality-red.csv')
 print(wine_quality.head())
